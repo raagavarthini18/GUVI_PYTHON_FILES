@@ -1,0 +1,6 @@
+lst=[1,3,5,6,4,9]
+for i in lst:
+    if i%2==0:
+        continue
+    else:
+        print(i)
